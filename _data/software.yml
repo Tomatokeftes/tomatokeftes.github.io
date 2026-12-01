@@ -101,6 +101,9 @@ contributions:
       - number: 405
         title: Import the Xenium onboard analysis (clustering, PCA, UMAP, differential expression) into the table
         status: open
+      - number: 435
+        title: "docs: list Thyra under readers from third-party libraries"
+        status: merged
 
   - name: BTR_pipeline
     org: ioanasarah
@@ -109,6 +112,27 @@ contributions:
     pull_requests:
       - number: 7
         title: Fix bugs across the pipeline
+        status: merged
+
+  - name: ecosystem-packages
+    org: scverse
+    repo: scverse/ecosystem-packages
+    description: "Registry for scverse ecosystem packages"
+    pull_requests:
+      - number: 456
+        title: "Add Thyra"
+        status: open
+      - number: 476
+        title: "feat: add the tag mass spectrometry imaging"
+        status: open
+
+  - name: GlycoGenius
+    org: LoponteHF
+    repo: LoponteHF/GlycoGenius
+    description: "GlycoGenius is a python program that aims to be an all-in-one solution for data analysis of full scan/DDA spectra from N/O-glycomics, GAGs, glycopeptides and other glycoconjugates."
+    pull_requests:
+      - number: 2
+        title: "Allow numpy 2 and newer pandas"
         status: merged
 
 # Pull requests that new_contributions.py should not add, as owner/repo#number.
