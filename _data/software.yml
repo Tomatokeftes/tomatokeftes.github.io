@@ -121,10 +121,10 @@ contributions:
     pull_requests:
       - number: 456
         title: Add Thyra to the scverse ecosystem
-        status: open
+        status: merged
       - number: 476
         title: Add a mass spectrometry imaging tag
-        status: open
+        status: merged
 
   - name: GlycoGenius
     org: LoponteHF
